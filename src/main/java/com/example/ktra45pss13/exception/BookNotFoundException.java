@@ -1,0 +1,8 @@
+package com.example.ktra45pss13.exception;
+
+public class BookNotFoundException extends RuntimeException {
+
+    public BookNotFoundException(Long id) {
+        super("Book not found with id: " + id);
+    }
+}
